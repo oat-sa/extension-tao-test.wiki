@@ -455,6 +455,7 @@ Methods | Provider | Promise | Middleware | Events | Purpose
 `init()`| [x] | [x] | [x] | `init` | Initializes the proxy. Forwards the config to the provider. If `addCallActionParams()` has been called before, the parameters will be extended.
 `destroy()`| [x] | [x] | [x] | `destroy` | Cleans up and destroys the proxy. If a communicator has been loaded it will be destroyed once the proxy has been cleaned up.
 `getTokenHandler()` | [ ] | [ ] | [ ] | | Gets the security token handler, to be used to secure the requests.
+`hasCommunicator()` | [ ] | [ ] | [ ] | | Checks if a communicator has been requested.
 `getCommunicator()` | [ ] | [x] | [ ] | | Gets access to the communication channel, loads it if not present. Can throw error if the provider does not provide the method `.loadCommunicator()`. Automatically bind some communicator events to the proxy: `error`, `receive`.
 `channel(name, listener)` | [ ] | [ ] | [ ] | | Registers a listener on a particular channel. Does nothing if the communicator is disabled. Returns the instance.
 `send(channel, message)` | [ ] | [x] | [ ] | | Sends an messages through the communication implementation. Can throw exception if the communicator is disabled or closed. The returned promise will be resolved with the endpoint response.
