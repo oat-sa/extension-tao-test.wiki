@@ -1,5 +1,6 @@
 Test Runner
 ===========
+> This article describes the *new* TAO test driver.
 
 - [Runner](#runner)
     - [Runner Usage](#runner-usage)
