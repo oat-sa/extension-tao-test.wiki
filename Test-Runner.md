@@ -209,8 +209,8 @@ Event | Parameters | Purpose
 `init` | | Triggered when the `init()` method has been called.
 `render` | | Triggered when the `render()` method has been called.
 `ready` | | Triggered when the runner is ready to work.
-`loaditem` | `itemRef` | Triggered when the `loadItem()` method has been called.
-`renderitem` | `itemRef`, `itemData` | Triggered when the `renderItem()` method has been called.
+`loaditem` | `itemRef`, `itemData` | Triggered when the `loadItem()` method has been called, so the item is loaded.
+`renderitem` | `itemRef`, `itemData` | Triggered when the `renderItem()` method has been called, so the item is rendered.
 `unloaditem` | `itemRef` | Triggered when the `unloadItem()` method has been called.
 `disableitem` | `itemRef` | Triggered when the `disableItem()` method has been called.
 `enableitem` | `itemRef` | Triggered when the `enableItem()` method has been called.
